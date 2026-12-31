@@ -104,18 +104,20 @@ strong { font-weight: 700; }
 .wordmark-en {
   font-family: var(--font-latin);
   font-weight: 600;
-  font-size: 1.72rem;
+  font-size: 1.22rem;
   letter-spacing: 0.02em;
   line-height: 1;
+  white-space: nowrap;
 }
 .wordmark-ko {
-  font-size: 0.7rem;
+  font-size: 0.66rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.04em;
   color: var(--rose-text);
+  white-space: nowrap;
 }
 .masthead-tel {
-  font-size: 0.94rem;
+  font-size: 0.84rem;
   font-weight: 600;
   color: var(--ink);
   text-decoration: none;
