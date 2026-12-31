@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bride-ellie.vercel.app/sitemap.xml
