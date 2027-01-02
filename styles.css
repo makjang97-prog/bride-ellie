@@ -525,6 +525,7 @@ h2 {
   color: rgba(251, 236, 232, 0.72);
 }
 .footer-meta span { white-space: nowrap; }
+.footer-operator { margin-top: 6px; font-size: 0.8rem; color: rgba(251, 236, 232, 0.6); }
 
 /* =========================================================
    Responsive
